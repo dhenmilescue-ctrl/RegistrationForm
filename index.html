@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registration System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="card">
+      <h1>Student Registration System</h1>
+
+      <div class="section">
+        <h3>Student Information</h3>
+        STUDENT ID <br />
+        <input
+          type="text"
+          id="studentId"
+          placeholder="Enter the student's ID number"
+        /><br />
+        FULL NAME <br />
+        <input
+          type="text"
+          id="fullName"
+          placeholder="Enter the student's complete name"
+        /><br />
+        COURSE <br />
+        <input
+          type="text"
+          id="course"
+          placeholder="Enter the student's course(e.g., BSIT)"
+        /><br />
+      </div>
+
+      <div class="section">
+        <h3>Year Level</h3>
+        <input
+          type="radio"
+          name="yearLevel"
+          id="year1"
+          value="First Year"
+        />First year<br />
+        <input
+          type="radio"
+          name="yearLevel"
+          id="year2"
+          value="Second Year"
+        />Second year<br />
+        <input
+          type="radio"
+          name="yearLevel"
+          id="year3"
+          value="Third Year"
+        />Third year<br />
+        <input
+          type="radio"
+          name="yearLevel"
+          id="year4"
+          value="Fourth Year"
+        />Fourth year<br />
+      </div>
+
+      <div class="section">
+        <h3>Enrollment Type</h3>
+        <input type="radio" name="enrollType" id="regular" value="Regular" />
+        Regular<br />
+        <input
+          type="radio"
+          name="enrollType"
+          id="irregular"
+          value="Irregular"
+        />Irregular<br />
+      </div>
+
+      <div class="section">
+        <h3>Subject Selection (3 units each)</h3>
+        <input
+          type="checkbox"
+          id="sub1"
+          value="Computer Programming 2"
+        />Computer Programming 2<br />
+        <input
+          type="checkbox"
+          id="sub2"
+          value="Object-Oriented Programming"
+        />Object-Oriented Programming<br />
+        <input
+          type="checkbox"
+          id="sub3"
+          value="Data Structures and Algorithms"
+        />Data Structures and Algorithms<br />
+        <input type="checkbox" id="sub4" value="Web Technologies" />Web
+        Technologies<br />
+        <input
+          type="checkbox"
+          id="sub5"
+          value="Human-Computer Interaction"
+        />Human-Computer Interaction<br />
+      </div>
+
+      <div class="section">
+        <h3>Mode of Payment</h3>
+
+        <select id="payment">
+          <option value="">--- Select payment method</option>
+          <option value="Cash">Cash</option>
+          <option value="GCash">Gcash</option>
+          <option value="Bank Transfer">Bank Transfer</option>
+        </select>
+
+        <button type="button" onclick="submitRegistration()">
+          Submit Registration</button
+        ><br />
+
+        <p id="summary" hidden></p>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
